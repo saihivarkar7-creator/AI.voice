@@ -1,0 +1,240 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(145deg, #1a1c29, #12131f);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Main Container */
+
+.voice-assistant {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 620px;
+  background: rgba(40, 44, 66, 0.9);
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.8),
+    0 -10px 20px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 3px solid transparent;
+  animation:
+    borderPulse 3s infinite,
+    fadeIn 1.5s ease-out forwards;
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Border Animation */
+
+@keyframes borderPulse {
+  0% {
+    border-color: #5f3dc4;
+  }
+  25% {
+    border-color: #3bc9db;
+  }
+  50% {
+    border-color: #51cf66;
+  }
+  75% {
+    border-color: #f59f00;
+  }
+  100% {
+    border-color: #ff6b6b;
+  }
+}
+
+/* AI Image */
+
+.ai {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
+
+  border: 3px solid #4dabf7;
+  box-shadow: 0 0 12px #4dabf7, 0 0 25px #228be6;
+
+  margin: 0 auto 20px;
+}
+
+@keyframes pulseImage {
+  0% {
+    box-shadow: 0 0 10px #4dabf7;
+  }
+  50% {
+    box-shadow: 0 0 30px #4dabf7;
+  }
+  100% {
+    box-shadow: 0 0 10px #4dabf7;
+  }
+}
+
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Heading */
+
+h2 {
+  font-size: 1.7rem;
+  margin: 20px 0;
+  color: #4dabf7;
+  text-shadow:
+    0 4px 15px rgba(77, 171, 247, 0.6),
+    0 0 25px #4dabf7;
+  animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Button */
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 25px;
+  margin-top: 15px;
+  color: white;
+  background: linear-gradient(145deg, #5f3dc4, #3bc9db);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease-in-out;
+  animation: bounceIn 1.5s ease-out;
+}
+
+.btn:hover {
+  background: linear-gradient(145deg, #3bc9db, #51cf66);
+  transform: scale(1.1);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
+}
+
+.btn i {
+  font-size: 1.2rem;
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Transcript */
+
+.transcript {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #dcdcdc;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Information */
+
+.information {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #dcdcdc;
+  text-align: center;
+  line-height: 1.5;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .voice-assistant {
+    padding: 25px 15px;
+  }
+
+  .ai {
+    width: 170px;
+    height: 170px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .information {
+    font-size: 0.9rem;
+  }
+}
+
+
+.voice-assistant img.ai {
+  width: 250px !important;
+  height: 250px !important;
+  min-width: 250px;
+  min-height: 250px;
+  max-width: 250px;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  display: block;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 3px solid #4dabf7 !important;
+  box-shadow: 0 0 12px #4dabf7, 0 0 25px #228be6;
+}
